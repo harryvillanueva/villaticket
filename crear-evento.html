@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nuevo Evento - TicketApp</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo-area" onclick="window.location.href='index.html'">
+                <span class="material-icons-outlined logo-icon">confirmation_number</span>
+                <span class="logo-text">TicketApp Vendedores</span>
+            </div>
+            <nav class="nav-links">
+                <span style="color:white;">Panel de Administración</span>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container" style="max-width: 800px; margin-top: 40px;">
+        <h2 class="section-title">Publicar Nuevo Evento</h2>
+        
+        <div class="card-evento" style="padding: 30px; cursor: default; transform: none;">
+            <form id="crearEventoForm">
+                
+                <div class="form-group">
+                    <label class="form-label">Título del Evento</label>
+                    <input type="text" id="titulo" class="form-control" placeholder="Ej: Concierto de Rock 2025" required>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Categoría</label>
+                    <select id="categoria" class="form-control">
+                        <option value="Concierto">Concierto</option>
+                        <option value="Teatro">Teatro</option>
+                        <option value="Deportes">Deportes</option>
+                        <option value="Otros">Otros</option>
+                    </select>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div class="form-group">
+                        <label class="form-label">Fecha</label>
+                        <input type="date" id="fecha" class="form-control" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Hora</label>
+                        <input type="time" id="hora" class="form-control" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Ubicación / Recinto</label>
+                    <input type="text" id="ubicacion" class="form-control" placeholder="Ej: Estadio Nacional" required>
+                </div>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+                    <div class="form-group">
+                        <label class="form-label">Precio (€)</label>
+                        <input type="number" id="precio" class="form-control" placeholder="0.00" min="0" step="0.01" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="form-label">Stock Total (Entradas)</label>
+                        <input type="number" id="stock" class="form-control" placeholder="100" min="1" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label class="form-label">Imagen del Evento</label>
+                    <div class="upload-area" id="drop-zone">
+                        <span class="material-icons-outlined upload-icon">cloud_upload</span>
+                        <p style="color: var(--text-muted);">Arrastra una imagen aquí o haz clic para subir</p>
+                        <input type="file" id="imagenInput" accept="image/*" style="display: none;">
+                    </div>
+                    <div id="preview-container" style="margin-top: 10px; display: none;">
+                        <img id="img-preview" src="" style="width: 100px; height: 60px; object-fit: cover; border-radius: 5px;">
+                    </div>
+                </div>
+
+                <hr style="border-color: var(--border); margin: 30px 0;">
+
+                <button type="submit" class="btn btn-primary" style="width: 100%; padding: 15px; font-size: 1.1rem;">
+                    Publicar Evento
+                </button>
+
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    
+</body>
+</html>

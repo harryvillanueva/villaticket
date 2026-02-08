@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Villaticket - Entradas al mejor precio</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <div class="logo-area">
+                
+                <span class="logo-text">Villaticket</span>
+            </div>
+
+            <div class="search-bar">
+                <span class="material-icons-outlined">search</span>
+                <input type="text" placeholder="Buscar eventos, conciertos, teatro...">
+            </div>
+
+            <nav class="nav-links">
+                <a href="crear-evento.html" class="nav-item">Crear Evento</a>
+                
+                <div class="auth-buttons">
+                    <a href="login.html" class="btn btn-text">Ingresar</a>
+                    <a href="registro.html" class="btn btn-primary">Regístrate</a>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-content">
+            <h1>Vive experiencias inolvidables</h1>
+            <p>Descubre los mejores eventos de tu ciudad en un solo lugar.</p>
+        </div>
+    </section>
+
+    <div class="container filters-section">
+        <button class="chip active">Todos</button>
+        <button class="chip">Conciertos</button>
+        <button class="chip">Teatro</button>
+        <button class="chip">Cursos</button>
+        <button class="chip">Deportes</button>
+        <button class="chip">Stand-up</button>
+    </div>
+
+    <main class="container">
+        <h2 class="section-title">Eventos Destacados</h2>
+        <div id="grid-eventos" class="grid-eventos">
+            <div class="loading">Cargando eventos...</div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-col">
+                <h3>TicketApp</h3>
+                <p>Tu plataforma de confianza para la gestión de entradas y eventos.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Descubre</h4>
+                <a href="#">Eventos hoy</a>
+                <a href="#">Este fin de semana</a>
+            </div>
+            <div class="footer-col">
+                <h4>Organiza</h4>
+                <a href="#">Vender entradas</a>
+                <a href="#">Acceso Vendedores</a>
+            </div>
+        </div>
+        <div class="copyright">
+            © 2025 villaticket - desarrollado por harry villanueva
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
